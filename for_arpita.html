@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8e9ff">
+<title>For Arpita ♡</title>
+<style>
+  :root {
+    --pink: #ffd9e9;
+    --pink-deep: #f5a9ce;
+    --lavender: #e4d8ff;
+    --purple: #8a6bb8;
+    --ink: #594665;
+    --white: rgba(255,255,255,.78);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; min-height: 100vh; overflow-x: hidden;
+    font-family: ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(ellipse at 12% 15%, rgba(255,255,255,.9), transparent 35%),
+      radial-gradient(ellipse at 90% 80%, rgba(255,218,238,.95), transparent 35%),
+      linear-gradient(135deg, #fff0f6 0%, #f0e8ff 48%, #fff0f7 100%);
+  }
+  .floaties { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+  .floaty {
+    position: absolute; bottom: -50px; opacity: 0;
+    animation: drift linear infinite;
+    filter: drop-shadow(0 4px 8px rgba(174,123,185,.15));
+  }
+  @keyframes drift {
+    0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+    12% { opacity: .65; }
+    85% { opacity: .5; }
+    100% { transform: translateY(-115vh) rotate(35deg); opacity: 0; }
+  }
+  .sparkle {
+    position: fixed; color: white; font-size: 18px; opacity: .75;
+    animation: twinkle 2.5s ease-in-out infinite alternate; pointer-events: none;
+  }
+  @keyframes twinkle { from { opacity: .25; transform: scale(.8); } to { opacity: .9; transform: scale(1.15); } }
+  main {
+    position: relative; z-index: 1; width: min(760px, calc(100% - 28px));
+    margin: 0 auto; padding: 36px 0 52px;
+  }
+  .top-note { text-align: center; color: #9b80b5; font-size: .83rem; letter-spacing: .12em; text-transform: uppercase; }
+  .card {
+    position: relative; margin: 20px 0; padding: clamp(24px, 6vw, 48px);
+    border: 1px solid rgba(255,255,255,.9); border-radius: 30px;
+    background: var(--white); backdrop-filter: blur(14px);
+    box-shadow: 0 18px 55px rgba(160,120,190,.13);
+    text-align: center;
+  }
+  .seal {
+    width: 82px; height: 82px; margin: 0 auto 20px; display: grid; place-items: center;
+    border-radius: 50%; background: linear-gradient(145deg, #ffe1ed, #e4d8ff);
+    font-size: 2.2rem; box-shadow: 0 8px 25px rgba(192,143,205,.2);
+    animation: bob 3s ease-in-out infinite;
+  }
+  @keyframes bob { 0%,100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-7px) rotate(4deg); } }
+  h1 { font-size: clamp(2.2rem, 8vw, 4rem); line-height: 1.05; margin: 0 0 16px; color: #8d6bb2; letter-spacing: -.045em; }
+  h2 { color: #9875b8; font-size: clamp(1.45rem, 5vw, 2rem); margin: 0 0 14px; }
+  p { font-size: 1.03rem; line-height: 1.85; margin: 10px 0; }
+  .subtitle { max-width: 490px; margin: 0 auto; color: #806d8d; }
+  .pill { display: inline-block; margin-top: 24px; padding: 8px 14px; border-radius: 999px; background: #fff0f7; color: #a46e9c; font-size: .9rem; }
+  .button-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 25px; }
+  button {
+    border: 0; border-radius: 999px; padding: 13px 21px; cursor: pointer;
+    font: inherit; font-weight: 700; transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+  button:hover { transform: translateY(-2px); }
+  button:focus-visible { outline: 3px solid #a985d3; outline-offset: 3px; }
+  .primary { color: white; background: linear-gradient(120deg, #ed9fc5, #ae91e5); box-shadow: 0 8px 20px rgba(185,130,197,.25); }
+  .secondary { color: #8b70a8; background: #f3eaff; }
+  .letter { text-align: left; }
+  .letter p { color: #705b7e; }
+  .signature { margin-top: 24px; text-align: right; color: #9b72b1; font-style: italic; font-size: 1.1rem; }
+  .hidden-note {
+    display: none; margin-top: 22px; padding: 20px; border-radius: 20px;
+    background: linear-gradient(135deg, #fff0f7, #f0eaff); animation: appear .45s ease both;
+  }
+  .hidden-note.show { display: block; }
+  @keyframes appear { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  .question { background: rgba(255,255,255,.72); }
+  .response { min-height: 28px; margin-top: 14px; color: #9875b8; font-weight: 700; }
+  .footer { text-align: center; color: #a38db1; font-size: .85rem; padding: 8px 10px 0; }
+  .footer span { color: #e28db9; }
+  .tiny { font-size: .88rem; color: #a18eac; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+  }
+</style>
+</head>
+<body>
+<div class="floaties" id="floaties" aria-hidden="true"></div>
+<div class="sparkle" style="top:12%;left:8%">✦</div>
+<div class="sparkle" style="top:27%;right:9%;animation-delay:.8s">✧</div>
+<div class="sparkle" style="top:65%;left:5%;animation-delay:1.2s">✦</div>
+<div class="sparkle" style="top:82%;right:7%;animation-delay:.4s">✧</div>
+
+<main>
+  <div class="top-note">a little page made just for you ♡</div>
+
+  <section class="card">
+    <div class="seal" aria-hidden="true">💌</div>
+    <h1>I'm sorry,<br>Arpita.</h1>
+    <p class="subtitle">I know things don't always feel okay just because someone says “sorry.” So I wanted to make you something small, just for you.</p>
+    <div class="pill">a tiny reminder that you matter ♡</div>
+    <div class="button-row">
+      <button class="primary" id="readLetter">Read my letter 💗</button>
+      <button class="secondary" id="softHearts">Send a little softness ✨</button>
+    </div>
+  </section>
+
+  <section class="card letter" id="letter">
+    <h2>Dear Arpita, 🌷</h2>
+    <p>I'm sorry for hurting you or making you feel upset. I don't want to brush your feelings aside, make excuses, or expect you to be okay before you actually are.</p>
+    <p>You matter to me, and your feelings deserve to be heard. If I got something wrong, I want to listen and understand—not just say the right words and move on.</p>
+    <p>You don't have to forgive me instantly, and you don't have to pretend you're not angry. Take the time you need. When you're ready, I'd like to talk properly and do better through my actions, not just this little page.</p>
+    <p>Until then, here's a small reminder: even on an angry day, you deserve gentleness, honesty, and care. 🌙</p>
+    <div class="signature">I'm genuinely sorry. ♡</div>
+    <p class="tiny">P.S. This page is cute, but I know real apologies mean listening and making things right.</p>
+  </section>
+
+  <section class="card">
+    <h2>A tiny flower for you 🌸</h2>
+    <p>Tap the button. It's not a replacement for an apology—just a little softness for your day.</p>
+    <div class="button-row">
+      <button class="primary" id="flowerButton">A flower, for you 🌷</button>
+    </div>
+    <div class="hidden-note" id="flowerNote">
+      <div style="font-size:2.5rem">🌷 🌸 🌷</div>
+      <p>One tiny flower, with no pressure to smile or forgive me right now.</p>
+    </div>
+  </section>
+
+  <section class="card question">
+    <h2>When you're ready… 💭</h2>
+    <p>Would you let me listen to how you feel?</p>
+    <p class="tiny">No pressure. You can take your time.</p>
+    <div class="button-row">
+      <button class="primary" id="talkButton">Okay, let's talk 💗</button>
+      <button class="secondary" id="timeButton">I need some time 🌙</button>
+    </div>
+    <div class="response" id="response" role="status" aria-live="polite"></div>
+  </section>
+
+  <div class="footer">made with care, just for <span>Arpita</span> ♡</div>
+</main>
+
+<script>
+  // Decorative floating hearts and sparkles; everything works offline.
+  const floaties = document.getElementById('floaties');
+  const symbols = ['♡', '♥', '✧', '✿', '⋆'];
+  for (let i = 0; i < 22; i++) {
+    const item = document.createElement('span');
+    item.className = 'floaty';
+    item.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    item.style.left = Math.random() * 100 + '%';
+    item.style.fontSize = (14 + Math.random() * 22) + 'px';
+    item.style.animationDuration = (9 + Math.random() * 13) + 's';
+    item.style.animationDelay = (-Math.random() * 20) + 's';
+    item.style.color = ['#e8a5cb', '#b9a0e8', '#f3bad5'][Math.floor(Math.random() * 3)];
+    floaties.appendChild(item);
+  }
+
+  document.getElementById('readLetter').addEventListener('click', () => {
+    document.getElementById('letter').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  document.getElementById('softHearts').addEventListener('click', () => {
+    for (let i = 0; i < 12; i++) {
+      const heart = document.createElement('span');
+      heart.textContent = ['♡', '♥', '✧'][Math.floor(Math.random() * 3)];
+      heart.style.cssText = `position:fixed;left:${15 + Math.random() * 70}%;top:${35 + Math.random() * 35}%;z-index:5;pointer-events:none;color:${Math.random() > .5 ? '#e69bc5' : '#ac91df'};font-size:${18 + Math.random() * 20}px;transition:transform 1.4s ease,opacity 1.4s ease;`;
+      document.body.appendChild(heart);
+      requestAnimationFrame(() => {
+        heart.style.transform = `translate(${Math.random() * 100 - 50}px,-${90 + Math.random() * 120}px) rotate(${Math.random() * 50 - 25}deg)`;
+        heart.style.opacity = '0';
+      });
+      setTimeout(() => heart.remove(), 1500);
+    }
+  });
+
+  document.getElementById('flowerButton').addEventListener('click', () => {
+    const note = document.getElementById('flowerNote');
+    note.classList.toggle('show');
+    document.getElementById('flowerButton').textContent =
+      note.classList.contains('show') ? 'One more little hug of flowers 🌸' : 'A flower, for you 🌷';
+  });
+
+  document.getElementById('talkButton').addEventListener('click', () => {
+    document.getElementById('response').textContent = "I'll listen. Your feelings matter, and I'll take them seriously. ♡";
+  });
+  document.getElementById('timeButton').addEventListener('click', () => {
+    document.getElementById('response').textContent = "Of course. Take the time you need—there's no pressure. 🌙";
+  });
+</script>
+</body>
+</html>
